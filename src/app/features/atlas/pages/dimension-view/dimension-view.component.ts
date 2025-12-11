@@ -3,11 +3,12 @@ import { ActivatedRoute, Router } from '@angular/router';
 import { GridModule } from '@progress/kendo-angular-grid';
 import { DataService, AtlasNode } from '../../../../core/services/data.service';
 import { BreadcrumbComponent } from '../../components/breadcrumb/breadcrumb.component';
+import { DimensionChartComponent } from '../../components/dimension-chart/dimension-chart.component';
 
 @Component({
   selector: 'app-dimension-view',
   standalone: true,
-  imports: [GridModule, BreadcrumbComponent],
+  imports: [BreadcrumbComponent, DimensionChartComponent, GridModule],
   templateUrl: './dimension-view.component.html',
   styleUrls: ['./dimension-view.component.scss'],
 })

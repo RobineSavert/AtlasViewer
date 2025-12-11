@@ -18,6 +18,10 @@
       </kendo-grid>
     }
 
+    @if (n.items?.length || n.children?.length) {
+      <app-dimension-chart [node]="n"></app-dimension-chart>
+    }
+
     @if (n.children?.length) {
       <h2 class="subheading">Explore further</h2>
 
