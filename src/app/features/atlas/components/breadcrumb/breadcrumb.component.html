@@ -1,0 +1,15 @@
+<nav class="breadcrumbs">
+  @for (c of items; let last = $last; track c.id) {
+    <span
+      class="crumb"
+      [class.active]="last"
+      (click)="!last && go(c.id)"
+    >
+      {{ c.label }}
+    </span>
+
+    @if (!last) {
+      <span class="divider">›</span>
+    }
+  }
+</nav>

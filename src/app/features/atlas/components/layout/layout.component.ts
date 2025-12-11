@@ -2,11 +2,12 @@ import { Component, inject, signal } from '@angular/core';
 import { Router, RouterOutlet } from '@angular/router';
 import { DataService } from '../../../../core/services/data.service';
 import { CommonModule } from '@angular/common';
+import {AppTopBar } from '../appbar/appbar.component'
 
 @Component({
   selector: 'app-layout',
   standalone: true,
-  imports: [CommonModule, RouterOutlet],
+  imports: [CommonModule, RouterOutlet, AppTopBar],
   templateUrl: './layout.component.html',
   styleUrls: ['./layout.component.scss']
 })

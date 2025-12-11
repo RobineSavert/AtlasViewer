@@ -1,0 +1,32 @@
+.breadcrumbs {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 60px;
+
+  .crumb {
+    cursor: default;
+    transition: color .2s;
+
+    &:not(.active) {
+      cursor: pointer;
+
+      &:hover {
+        color: #000;
+      }
+    }
+
+    &.active {
+      font-weight: 600;
+      color: #000;
+    }
+  }
+}
+
+
+
+.divider {
+  color: #aaa;
+}

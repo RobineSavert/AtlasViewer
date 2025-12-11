@@ -1,21 +1,10 @@
 @if (node; as n) {
 
   <div class="page-header">
-    <div class="breadcrumbs">
-      @for (c of breadcrumbs; let i = $index; track c.id) {
-        <span
-          class="crumb"
-          (click)="goTo(c.id)"
-          [class.active]="i === breadcrumbs.length - 1"
-        >
-          {{ c.label }}
-        </span>
-
-        @if (i < breadcrumbs.length - 1) {
-          <span class="divider">›</span>
-        }
-      }
-    </div>
+    <app-breadcrumb
+      [items]="breadcrumbs"
+      (navigate)="goTo($event)">
+    </app-breadcrumb>
 
     <h1>{{ n.label }}</h1>
   </div>
