@@ -1,16 +1,11 @@
 @if (node; as n) {
-
   <div class="page-header">
-    <app-breadcrumb
-      [items]="breadcrumbs"
-      (navigate)="goTo($event)">
-    </app-breadcrumb>
+    <app-breadcrumb [items]="breadcrumbs" (navigate)="goTo($event)"> </app-breadcrumb>
 
     <h1>{{ n.label }}</h1>
   </div>
 
   <div class="page-body">
-
     @if (n.items?.length) {
       <kendo-grid
         [kendoGridBinding]="n.items ?? []"
@@ -35,6 +30,5 @@
         }
       </div>
     }
-
   </div>
 }

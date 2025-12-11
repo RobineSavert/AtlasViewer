@@ -14,7 +14,7 @@
   kendo-grid {
     border-radius: 12px;
     overflow: hidden;
-    box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
     background: white;
   }
 }
@@ -31,14 +31,16 @@
     border-radius: 10px;
     border: 1px solid #eee;
     cursor: pointer;
-    transition: box-shadow .15s, transform .1s;
+    transition:
+      box-shadow 0.15s,
+      transform 0.1s;
 
     h3 {
       margin: 0 0 8px 0;
     }
 
     &:hover {
-      box-shadow: 0 4px 16px rgba(0,0,0,0.06);
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
       transform: translateY(-2px);
     }
   }

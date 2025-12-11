@@ -1,6 +1,5 @@
 import { Component } from '@angular/core';
-import { LayoutComponent }
-  from './features/atlas/components/layout/layout.component';
+import { LayoutComponent } from './features/atlas/components/layout/layout.component';
 
 @Component({
   selector: 'app-root',

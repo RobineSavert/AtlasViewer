@@ -9,7 +9,6 @@ export interface AtlasNode {
 
 @Injectable({ providedIn: 'root' })
 export class DataService {
-
   private atlas: AtlasNode = {
     id: 'world',
     label: 'World',
@@ -25,17 +24,17 @@ export class DataService {
               { city: 'Amsterdam', population: 921000 },
               { city: 'Rotterdam', population: 586000 },
               { city: 'Utrecht', population: 357000 },
-            ]
+            ],
           },
           {
             id: 'germany',
             label: 'Germany',
             items: [
               { city: 'Berlin', population: 3660000 },
-              { city: 'Hamburg', population: 1840000 }
-            ]
-          }
-        ]
+              { city: 'Hamburg', population: 1840000 },
+            ],
+          },
+        ],
       },
       {
         id: 'asia',
@@ -46,20 +45,20 @@ export class DataService {
             label: 'Japan',
             items: [
               { city: 'Tokyo', population: 13960000 },
-              { city: 'Osaka', population: 2690000 }
-            ]
+              { city: 'Osaka', population: 2690000 },
+            ],
           },
           {
             id: 'china',
             label: 'China',
             items: [
               { city: 'Shanghai', population: 26300000 },
-              { city: 'Beijing', population: 21800000 }
-            ]
-          }
-        ]
-      }
-    ]
+              { city: 'Beijing', population: 21800000 },
+            ],
+          },
+        ],
+      },
+    ],
   };
 
   findPathTo(id: string): AtlasNode[] {
@@ -85,7 +84,6 @@ export class DataService {
     walk(this.atlas);
     return path;
   }
-
 
   getRoot(): AtlasNode {
     return this.atlas;

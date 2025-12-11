@@ -1,0 +1,9 @@
+<nav class="sidebar">
+  <ul class="sidebar-list">
+    @for (item of items; track item.id) {
+      <li class="sidebar-item" [class.active]="item.id === active" (click)="onClick(item.id)">
+        <span class="sidebar-label">{{ item.label }}</span>
+      </li>
+    }
+  </ul>
+</nav>

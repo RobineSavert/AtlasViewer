@@ -1,20 +1,7 @@
 <app-topbar></app-topbar>
 
 <div class="layout">
-  <nav class="sidebar">
-    <h3>Atlas</h3>
-
-    <ul>
-      @for (item of items; track item.id) {
-        <li
-          [class.active]="item.id === active()"
-          (click)="go(item.id)"
-        >
-          {{ item.label }}
-        </li>
-      }
-    </ul>
-  </nav>
+  <app-sidebar [items]="items" [active]="active()" (navigate)="go($event)" />
 
   <main class="content">
     <div class="page-wrapper">

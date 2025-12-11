@@ -2,14 +2,14 @@ import { Component, inject, signal } from '@angular/core';
 import { Router, RouterOutlet } from '@angular/router';
 import { DataService } from '../../../../core/services/data.service';
 import { CommonModule } from '@angular/common';
-import {AppTopBar } from '../appbar/appbar.component'
-
+import { AppTopBar } from '../appbar/appbar.component';
+import { SidebarComponent } from '../sidebar/sidebar.component';
 @Component({
   selector: 'app-layout',
   standalone: true,
-  imports: [CommonModule, RouterOutlet, AppTopBar],
+  imports: [CommonModule, RouterOutlet, AppTopBar, SidebarComponent],
   templateUrl: './layout.component.html',
-  styleUrls: ['./layout.component.scss']
+  styleUrls: ['./layout.component.scss'],
 })
 export class LayoutComponent {
   private data = inject(DataService);
