@@ -1,0 +1,51 @@
+@if (node; as n) {
+
+  <div class="page-header">
+    <div class="breadcrumbs">
+      @for (c of breadcrumbs; let i = $index; track c.id) {
+        <span
+          class="crumb"
+          (click)="goTo(c.id)"
+          [class.active]="i === breadcrumbs.length - 1"
+        >
+          {{ c.label }}
+        </span>
+
+        @if (i < breadcrumbs.length - 1) {
+          <span class="divider">›</span>
+        }
+      }
+    </div>
+
+    <h1>{{ n.label }}</h1>
+  </div>
+
+  <div class="page-body">
+
+    @if (n.items?.length) {
+      <kendo-grid
+        [kendoGridBinding]="n.items ?? []"
+        [sortable]="true"
+        [filterable]="true"
+        [height]="400"
+      >
+        <kendo-grid-column field="city" title="City"></kendo-grid-column>
+        <kendo-grid-column field="population" title="Population"></kendo-grid-column>
+      </kendo-grid>
+    }
+
+    @if (n.children?.length) {
+      <h2 class="subheading">Explore further</h2>
+
+      <div class="child-cards">
+        @for (child of n.children; track child.id) {
+          <div class="card" (click)="goTo(child.id)">
+            <h3>{{ child.label }}</h3>
+            <p>View details →</p>
+          </div>
+        }
+      </div>
+    }
+
+  </div>
+}
