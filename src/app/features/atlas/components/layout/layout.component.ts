@@ -7,8 +7,8 @@ import { CommonModule } from '@angular/common';
   selector: 'app-layout',
   standalone: true,
   imports: [CommonModule, RouterOutlet],
-  templateUrl: './drawer-layout.component.html',
-  styleUrls: ['./drawer-layout.component.scss']
+  templateUrl: './layout.component.html',
+  styleUrls: ['./layout.component.scss']
 })
 export class LayoutComponent {
   private data = inject(DataService);
